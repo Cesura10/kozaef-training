@@ -1,0 +1,87 @@
+# Ficha de EJEMPLO (local ficticio). Cópiala para un local real:
+#   cp negocios/ejemplo-restaurante.yaml negocios/mi-local.yaml
+# o crea una desde cero con:  npm run nuevo-local
+# Los archivos que empiezan por "ejemplo-" no se cargan en el servidor, solo sirven para probar.
+
+id: ejemplo-restaurante
+activo: true
+
+negocio:
+  nombre: Taberna El Olivo
+  tipo: restaurante de cocina mediterránea
+  descripcion: Cocina casera de mercado, arroces por encargo y vinos de la zona. Ambiente familiar.
+  direccion: Calle Mayor 12, 28001 Madrid (ficticia)
+  como_llegar: Metro Sol a 5 minutos. Parking público en Plaza Mayor.
+  telefono: "+34 910 000 000"
+  web: ""
+  redes:
+    instagram: "@tabernaelolivo (ficticio)"
+  zona_horaria: Europe/Madrid
+
+horario:
+  lunes: cerrado
+  martes: 13:00-16:00, 20:00-23:30
+  miercoles: 13:00-16:00, 20:00-23:30
+  jueves: 13:00-16:00, 20:00-23:30
+  viernes: 13:00-16:30, 20:00-00:00
+  sabado: 13:00-16:30, 20:00-00:00
+  domingo: 13:00-16:30
+
+festivos_y_cierres:
+  - Cerrado por vacaciones del 7 al 21 de enero.
+
+catalogo:
+  Entrantes:
+    - { nombre: Croquetas caseras de jamón (8 uds), precio: 10 }
+    - { nombre: Ensalada de tomate de temporada con ventresca, precio: 12 }
+    - { nombre: Pulpo a la brasa con parmentier, precio: 18 }
+  Arroces (mínimo 2 personas, precio por persona):
+    - { nombre: Arroz del señoret, precio: 17, descripcion: "por encargo con 24 h solo los fines de semana" }
+    - { nombre: Arroz negro, precio: 16 }
+  Principales:
+    - { nombre: Lubina a la espalda, precio: 22 }
+    - { nombre: Presa ibérica a la brasa, precio: 21 }
+  Postres:
+    - { nombre: Tarta de queso, precio: 6 }
+    - { nombre: Torrija con helado de vainilla, precio: 6.5 }
+  Menú del día (martes a viernes, mediodía):
+    - { nombre: Menú del día, precio: 15.5, descripcion: "primero, segundo, postre o café, pan y bebida" }
+
+informacion:
+  - Pago con tarjeta, efectivo y Bizum.
+  - Tenemos opciones sin gluten y vegetarianas; los alérgenos están en la carta física. Ante alergias graves, que lo indiquen al reservar.
+  - Terraza de 6 mesas (no se reserva, por orden de llegada).
+  - Se admiten perros en la terraza.
+  - Tronas disponibles.
+
+preguntas_frecuentes:
+  - pregunta: ¿Hacéis comida para llevar?
+    respuesta: Sí, todo menos los arroces. Se recoge en el local.
+  - pregunta: ¿Tenéis menú para grupos?
+    respuesta: Sí, a partir de 10 personas; el dueño envía las opciones.
+
+solicitudes:
+  tipos: [reserva de mesa, pedido para llevar, encargo de arroz]
+  datos_necesarios: [nombre, día, hora, número de personas]
+  instrucciones: >-
+    Grupos de más de 10 personas: registra la solicitud igualmente y di que el dueño les enviará el menú de grupos.
+    Los pedidos para llevar necesitan nombre, platos y hora de recogida.
+
+agente:
+  nombre: Lucía
+  tono: cercano, alegre y profesional; frases cortas, tuteando
+  idiomas: [español, inglés]
+  emojis: true
+  reglas_extra:
+    - Si preguntan por el menú del día de hoy, di que cambia a diario y que lo publicamos en Instagram a las 12:00.
+  mensaje_en_pausa: ""
+
+dueno:
+  telefonos: ["34600000001"]
+  horas_silencio_al_intervenir: 12
+  plantilla_aviso: ""
+  plantilla_idioma: es
+
+whatsapp:
+  phone_number_id: "100000000000001"
+  token_env: WHATSAPP_TOKEN

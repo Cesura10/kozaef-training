@@ -1,0 +1,26 @@
+{
+  "name": "agente-whatsapp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Agente de WhatsApp universal para negocios locales (multi-local, aprende con el dueño).",
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node --env-file-if-exists=.env --disable-warning=ExperimentalWarning dist/index.js",
+    "probar": "npm run build --silent && node --disable-warning=ExperimentalWarning --env-file-if-exists=.env dist/simulador.js",
+    "nuevo-local": "npm run build --silent && node --disable-warning=ExperimentalWarning dist/nuevo-local.js",
+    "uso": "npm run build --silent && node --env-file-if-exists=.env --disable-warning=ExperimentalWarning dist/uso.js",
+    "validar": "npm run build --silent && node --disable-warning=ExperimentalWarning dist/validar.js",
+    "test": "npm run build --silent && node --disable-warning=ExperimentalWarning --test dist/tests/*.test.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.20.0",
+    "yaml": "^2.9.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2"
+  }
+}

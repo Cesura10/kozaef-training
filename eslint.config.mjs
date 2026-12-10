@@ -16,6 +16,8 @@ const eslintConfig = defineConfig([
     ".open-next/**",
     ".wrangler/**",
     "docs/privado/**",
+    // Proyecto independiente con su propio package.json.
+    "agente-whatsapp/**",
   ]),
 ]);
 

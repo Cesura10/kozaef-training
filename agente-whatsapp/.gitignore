@@ -1,0 +1,7 @@
+node_modules/
+dist/
+data/
+.env
+# Los negocios reales NO se suben (datos de clientes). Solo los ejemplos.
+negocios/*.yaml
+!negocios/ejemplo-*.yaml
